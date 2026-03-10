@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="page">
+    <h1>QUIZ GAME</h1>
+    <input type="text" id="playerName" placeholder="Enter Your Name">
+    <button id="startBtn">START QUIZ</button>
+</div>
+
+<!-- QUIZ PAGE -->
+<div id="quizPage" class="page hidden">
+    <div id="progress"></div>
+    <div id="timer"></div>
+    <div id="question"></div>
+    <div id="options"></div>
+</div>
+
+<!-- LEADERBOARD PAGE -->
+<div id="leaderboardPage" class="page hidden">
+    <h2>Leaderboard</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Name</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody id="leaderboardBody"></tbody>
+        
+    </table>
+    <button onclick="restartQuiz()">Play Again</button>
+<button onclick="clearLeaderboard()">Reset Leaderboard</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
